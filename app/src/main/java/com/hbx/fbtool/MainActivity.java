@@ -23,9 +23,8 @@ import android.widget.ProgressBar;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import androidx.appcompat.app.AppCompatActivity;
-
-public class MainActivity extends AppCompatActivity {
+import android.app.Activity;
+public class MainActivity extends Activity {
 
     private static final String HOME    = "https://www.facebook.com/";
     private static final String SIGNUP  = "https://www.facebook.com/r.php";
